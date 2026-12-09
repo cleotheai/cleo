@@ -378,12 +378,14 @@ body {
   <div class="header">
     <h1>Bermuda Weather</h1>
     <div class="location">Bermuda — L.F. Wade International Airport</div>
-    <div class="updated" id="last-updated">Updated: 5:30 am Saturday, November 07, 2026</div>
+    <div class="updated" id="last-updated">Updated: 11:30 pm Tuesday, December 08, 2026</div>
   </div>
 
   <!-- Alerts from weather.bm -->
   <div class="alert-banner" id="alert-banner">
-<div class="alert-item"><strong>Small Craft Warning</strong><span class="alert-valid"></span></div>
+    <strong id="alert-title"></strong>
+    <span id="alert-body"></span>
+    <div class="alert-valid" id="alert-valid"></div>
   </div>
 
   <!-- Current conditions from weather.bm -->
@@ -393,11 +395,11 @@ body {
       <div class="stats-grid">
         <div class="stat-card">
           <div class="label">Temperature</div>
-          <div class="value"><span id="temp-value">23.0</span><span class="unit">°C</span></div>
+          <div class="value"><span id="temp-value">21.0</span><span class="unit">°C</span></div>
         </div>
         <div class="stat-card">
           <div class="label">Humidity</div>
-          <div class="value"><span id="humidity-value">79</span><span class="unit">%</span></div>
+          <div class="value"><span id="humidity-value">87</span><span class="unit">%</span></div>
         </div>
       </div>
     </div>
@@ -430,12 +432,11 @@ body {
     <div class="section-header">5-Day Forecast</div>
     <div class="section-body">
       <ul class="forecast-list" id="forecast-list">
-<li class="forecast-item"><span class="forecast-day">Today</span><span class="forecast-text">A mix of sun and cloud...</span><span class="forecast-temp">Hi <span>27°C</span></span></li>
-<li class="forecast-item"><span class="forecast-day">Tonight</span><span class="forecast-text">Partly cloudy...</span><span class="forecast-temp">Lo <span>23°C</span></span></li>
-<li class="forecast-item"><span class="forecast-day">Sunday</span><span class="forecast-text">Dry & bright start, cloudier later with 1 or 2 showers...</span><span class="forecast-temp">Hi <span>26°C</span></span><span class="forecast-temp">Lo <span>21°C</span></span></li>
-<li class="forecast-item"><span class="forecast-day">Monday</span><span class="forecast-text">Extensive sunshine developing after an early shower...</span><span class="forecast-temp">Hi <span>24°C</span></span><span class="forecast-temp">Lo <span>21°C</span></span></li>
-<li class="forecast-item"><span class="forecast-day">Tuesday</span><span class="forecast-text">Abundant sunshine...</span><span class="forecast-temp">Hi <span>24°C</span></span><span class="forecast-temp">Lo <span>20°C</span></span></li>
-<li class="forecast-item"><span class="forecast-day">Wednesday</span><span class="forecast-text">Generally sunny, chance of 1 or 2 showers overnight...</span><span class="forecast-temp">Hi <span>24°C</span></span><span class="forecast-temp">Lo <span>21°C</span></span></li>
+<li class="forecast-item"><span class="forecast-day">Tonight</span><span class="forecast-text">Cloudy with patchy rain easing through the night...</span><span class="forecast-temp">Lo <span>20°C</span></span></li>
+<li class="forecast-item"><span class="forecast-day">Wednesday</span><span class="forecast-text">Variable cloud layers, chance of a shower or two around...</span><span class="forecast-temp">Hi <span>24°C</span></span><span class="forecast-temp">Lo <span>21°C</span></span></li>
+<li class="forecast-item"><span class="forecast-day">Thursday</span><span class="forecast-text">Some sunny periods, chance of a couple late night showers...</span><span class="forecast-temp">Hi <span>24°C</span></span><span class="forecast-temp">Lo <span>22°C</span></span></li>
+<li class="forecast-item"><span class="forecast-day">Friday</span><span class="forecast-text">Cloudy with blustery showers increasing towards evening...</span><span class="forecast-temp">Hi <span>24°C</span></span><span class="forecast-temp">Lo <span>19°C</span></span></li>
+<li class="forecast-item"><span class="forecast-day">Saturday</span><span class="forecast-text">Sunny breaks with a few lingering blustery showers...</span><span class="forecast-temp">Hi <span>20°C</span></span><span class="forecast-temp">Lo <span>17°C</span></span></li>
       </ul>
     </div>
   </div>
@@ -447,11 +448,11 @@ body {
       <div class="sun-row" id="sun-times">
         <div class="sun-item">
           <span class="sun-label">Sunrise</span>
-          <span class="sun-time" id="sunrise-time">6:57 am</span>
+          <span class="sun-time" id="sunrise-time">6:59 am</span>
         </div>
         <div class="sun-item">
           <span class="sun-label">Sunset</span>
-          <span class="sun-time" id="sunset-time">7:36 pm</span>
+          <span class="sun-time" id="sunset-time">7:33 pm</span>
         </div>
         <div class="sun-item">
           <span class="sun-label">Moon Phase</span>
@@ -461,9 +462,10 @@ body {
       <div style="margin-top:16px;">
         <div style="font-size:13px; text-transform:uppercase; letter-spacing:0.8px; color:var(--muted); font-weight:600; margin-bottom:8px;">Tides — St. George's Island</div>
         <ul class="tide-list" id="tide-list">
-<li class="tide-item"><span class="tide-type">05:39</span><span class="tide-height">1.0m / 3.3ft</span></li>
-<li class="tide-item"><span class="tide-type">11:52</span><span class="tide-height">0.4m / 1.3ft</span></li>
-<li class="tide-item"><span class="tide-type">18:23</span><span class="tide-height">1.2m / 3.9ft</span></li>
+<li class="tide-item"><span class="tide-type">01:39</span><span class="tide-height">0.4m / 1.3ft</span></li>
+<li class="tide-item"><span class="tide-type">07:43</span><span class="tide-height">1.1m / 3.6ft</span></li>
+<li class="tide-item"><span class="tide-type">13:49</span><span class="tide-height">0.3m / 1.0ft</span></li>
+<li class="tide-item"><span class="tide-type">20:12</span><span class="tide-height">1.3m / 4.3ft</span></li>
         </ul>
       </div>
     </div>

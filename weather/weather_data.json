@@ -1,87 +1,82 @@
 {
   "current": {
-    "recorded_at": "5:55 am",
-    "condition": "Partly Cloudy",
-    "temperature_c": 23.0,
-    "humidity": 79
+    "recorded_at": "4:21 am",
+    "condition": "Mostly Cloudy",
+    "temperature_c": 21.0,
+    "humidity": 87
   },
-  "alerts": [
-    {
-      "title": "Small Craft Warning"
-    }
-  ],
+  "alerts": [],
   "forecast": {
-    "issue": "5:30 am Saturday, November 07, 2026",
+    "issue": "11:30 pm Tuesday, December 08, 2026",
     "synopsis": null,
-    "headline": "A breezy morning with one or two showers around to start...",
+    "headline": "Rain clearing to the south...",
     "periods": [
       {
-        "name": "Today",
-        "condition": "Today - A mix of sun and cloud...",
-        "temp_high": 27,
-        "wind_text": "easterly moderate to strong, easing moderate during the morning and light to moderate towards evening.."
-      },
-      {
         "name": "Tonight",
-        "condition": "Tonight - Partly cloudy...",
-        "temp_low": 23,
-        "wind_text": "easterly light to moderate, easing light late night and possibly becoming light and variable for a time towards dawn.."
-      },
-      {
-        "name": "Sunday",
-        "condition": "Sunday - Dry & bright start, cloudier later with 1 or 2 showers...",
-        "temp_high": 26,
-        "temp_low": 21,
-        "wind_text": "variable light, soon settling north-northwesterly and increasing light to moderate towards evening, then moderate overnight.."
-      },
-      {
-        "name": "Monday",
-        "condition": "Monday - Extensive sunshine developing after an early shower...",
-        "temp_high": 24,
-        "temp_low": 21,
-        "wind_text": "north-northwesterly light to moderate, backing west-northwesterly light to moderate during the day and increasing moderate overnight.."
-      },
-      {
-        "name": "Tuesday",
-        "condition": "Tuesday - Abundant sunshine...",
-        "temp_high": 24,
+        "condition": "Tonight - Cloudy with patchy rain easing through the night...",
         "temp_low": 20,
-        "wind_text": "west-northwesterly moderate, veering northwesterly for a time before backing west-northwesterly light to moderate overnight.."
+        "wind_text": "north-northeasterly light to moderate.."
       },
       {
         "name": "Wednesday",
-        "condition": "Wednesday - Generally sunny, chance of 1 or 2 showers overnight...",
+        "condition": "Wednesday - Variable cloud layers, chance of a shower or two around...",
         "temp_high": 24,
         "temp_low": 21,
-        "wind_text": "west-northwesterly light to moderate, gradually backing west-southwesterly towards evening and southwesterly overnight.."
+        "wind_text": "north-northeasterly light to moderate, gradually backing northerly by evening.."
+      },
+      {
+        "name": "Thursday",
+        "condition": "Thursday - Some sunny periods, chance of a couple late night showers...",
+        "temp_high": 24,
+        "temp_low": 22,
+        "wind_text": "north-northwesterly light, becoming south-southwesterly light to moderate early afternoon then rapidly increasing moderate to strong from evening and further increasing strong late night with stronger gusts in and around any showers.."
+      },
+      {
+        "name": "Friday",
+        "condition": "Friday - Cloudy with blustery showers increasing towards evening...",
+        "temp_high": 24,
+        "temp_low": 19,
+        "wind_text": "south-southwesterly strong, with gusts gale force to storm force in and around showers, veering westerly towards evening and west-northwesterly overnight.."
+      },
+      {
+        "name": "Saturday",
+        "condition": "Saturday - Sunny breaks with a few lingering blustery showers...",
+        "temp_high": 20,
+        "temp_low": 17,
+        "wind_text": "west-northwesterly strong, with gusts gale force in and around any lingering blustery showers.."
       }
     ]
   },
   "marine": {},
   "sun": {
-    "sunrise": "6:57 am",
-    "sunset": "7:36 pm",
-    "moon_rise": "2:52 am",
-    "moon_set": "5:30 pm"
+    "sunrise": "6:59 am",
+    "sunset": "7:33 pm",
+    "moon_rise": "5:13 am",
+    "moon_set": "6:44 pm"
   },
   "tides": [
     {
-      "time": "05:39",
-      "height_m": 1.0,
-      "height_ft": 3.3
-    },
-    {
-      "time": "11:52",
+      "time": "01:39",
       "height_m": 0.4,
       "height_ft": 1.3
     },
     {
-      "time": "18:23",
-      "height_m": 1.2,
-      "height_ft": 3.9
+      "time": "07:43",
+      "height_m": 1.1,
+      "height_ft": 3.6
+    },
+    {
+      "time": "13:49",
+      "height_m": 0.3,
+      "height_ft": 1.0
+    },
+    {
+      "time": "20:12",
+      "height_m": 1.3,
+      "height_ft": 4.3
     }
   ],
-  "fetched_at": "2026-11-07 07:01:24 ADT",
+  "fetched_at": "2026-12-09 05:32:46 ADT",
   "wind_from": "Windguru widget (sole wind/wave source \u2014 weather.bm wind/wave data excluded)",
-  "last_updated": "5:30 am Saturday, November 07, 2026"
+  "last_updated": "11:30 pm Tuesday, December 08, 2026"
 }
